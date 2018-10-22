@@ -2,6 +2,7 @@
 ## From Maintainers (social media love examples) 
 _- Please keep adding to it <3_
 
+https://twitter.com/LearnVuejs2/status/1052351082205208577
 https://twitter.com/_jscoach/status/930429575867355136
 https://twitter.com/left_pad/status/923697654084726784
 https://twitter.com/mweststrate/status/1018928640388730880
