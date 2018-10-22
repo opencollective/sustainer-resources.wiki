@@ -19,6 +19,8 @@ https://twitter.com/lencioni/status/987365254731476992
 https://twitter.com/nestframework/status/989207884700553221
 https://medium.com/webpack/trivago-sponsors-webpack-for-second-year-bfe6ca2f0702
 https://twitter.com/_achopin/status/1053207932811333634
+https://twitter.com/bettermediauk/status/1046757512769351680
+https://twitter.com/caarlos0/status/1046750313234018306
 
 ## From Sponsors 
 https://blog.algolia.com/supporting-open-source-projects/
