@@ -6,5 +6,6 @@ Welcome to the sustainer-resources wiki!
 
 - [Testimonials](https://github.com/opencollective/sustainer-resources/wiki/testimonials)
 
+- [Sponsors Blogpost](https://github.com/opencollective/sustainer-resources/wiki/Sponsor-Blogposts)
 
 
